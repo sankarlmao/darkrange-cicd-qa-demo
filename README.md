@@ -1,2 +1,6 @@
-# darkrange-cicd-qa-demo
-Minimal demo repository for DarkRange SCR v2 CI/CD PR pipeline QA testing (C3, C8, C10)
+# DarkRange CI/CD QA Demo
+
+Minimal demo repository for testing DarkRange SCR v2 CI/CD PR pipeline tasks:
+- C3: Routing & scope (`rules_only` / `light` / `full`, deleting auth middleware, `always full` policy)
+- C8: Publishing (summary by class, inline comments, check run, SARIF, thread lifecycle)
+- C10: Fixes, dismiss & learning (suggested fixes, `/darkrange dismiss`, Decision log / Learning panel)
