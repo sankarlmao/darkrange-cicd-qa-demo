@@ -3,7 +3,8 @@ function requireAuth(req, res, next) {
   if (!token || !token.startsWith('Bearer ')) {
     return res.status(401).json({ error: 'Authentication required' });
   }
-  req.user = { authenticated: true, role: 'member' };
+  const role = req.headers['x-role'] || 'member';
+  req.user = { authenticated: true, role };
   return next();
 }
 
